@@ -7,7 +7,7 @@ SuniO ("Say It. Sunio Reminds You When It Matters.") is a full-stack, voice-firs
 - **YouTube Product Walkthrough:** https://youtu.be/dGLScCdCPnI
 - **Pitch Deck:** [`Team SuniO Pitch Deck.pdf`](./Team%20SuniO%20Pitch%20Deck.pdf)
 - **Deployed Application:** https://sunio-voice-first-agent.vercel.app/
-- **Public GitHub Repository:** https://github.com/rajeyo316/SuniO
+- **Public GitHub Repository:** https://github.com/shivangi8656/Sunio-Voice-First-Agent
 
 ---
 
